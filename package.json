@@ -1,5 +1,5 @@
 {
-  "name": "mcp-turso-cloud",
+  "name": "@iflow-mcp/mcp-turso-cloud",
   "version": "0.0.11",
   "description": "MCP server for integrating Turso with LLMs",
   "mcpName": "io.github.spences10/mcp-turso-cloud",
